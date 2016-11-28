@@ -1,1 +1,4 @@
-Плагин был создан как пример для статьи: https://habrahabr.ru/post/275619/
+Rubrikator is an Oracle Application Express plug-in to create indexes.
+For more information please see page in the language you understand the best:
+
+English - Français - Русский
