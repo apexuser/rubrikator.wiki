@@ -1,1 +1,1 @@
-Rubrikator is an Oracle Application Express plug-in to create index. Please see example here:
+Rubrikator is an Oracle Application Express plug-in to create index. Please see an example here: https://apex.oracle.com/pls/apex/f?p=34599:3
