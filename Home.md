@@ -1,4 +1,4 @@
 Rubrikator is an Oracle Application Express plug-in to create indexes.
 For more information please see page in the language you understand the best:
 
-English - Français - Русский
+(English)[https://github.com/apexuser/rubrikator/wiki/English] - (Français)[] - (Русский)[]
