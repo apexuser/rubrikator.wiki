@@ -1,0 +1,1 @@
+Rubrikator est un plug-in d'Oracle Application Express pour créer indexes terminologiques. Veuillez vous voir un exemple ici: https://apex.oracle.com/pls/apex/f?p=34599:3
