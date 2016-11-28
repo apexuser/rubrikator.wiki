@@ -1,0 +1,1 @@
+Rubrikator is an Oracle Application Express plug-in to create index. Please see example here:
